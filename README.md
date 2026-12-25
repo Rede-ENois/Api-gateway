@@ -128,3 +128,8 @@ The `Dockerfile` uses a multi-stage build, a static stripped binary, a
 the YAML, `gatekeeper.header` picks where the key comes from; for example, use
 `header: Authorization` if the client sends the token there (the value must
 match an entry in `api_keys` exactly).
+
+## License
+
+GPL-3.0. The software is provided **"as is"**, with no warranty and no liability of the maintainers
+for how third parties use it — see [`DISCLAIMER.md`](DISCLAIMER.md).
